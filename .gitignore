@@ -1,0 +1,4 @@
+node_modules/
+**/.features-gen/**/*.spec.js
+playwright-report/
+test-results/
